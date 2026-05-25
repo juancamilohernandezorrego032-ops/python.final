@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Entorno local
+.env
+.env.local
+
+# Archivos grandes opcionales (descomenta si no quieres subir PDFs)
+# *.pdf

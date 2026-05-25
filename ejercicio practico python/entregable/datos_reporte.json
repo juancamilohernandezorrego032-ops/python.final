@@ -1,0 +1,13 @@
+{
+  "generado": "2026-05-25T08:31:33.241564",
+  "api_base": "http://localhost:8080/neoappapi",
+  "api_eventos": "http://localhost:8080/neoappapi/v1/eventos",
+  "total_eventos": 397,
+  "archivos": [
+    "grafico_api_origenes.png",
+    "grafico_api_tipos.png",
+    "grafico_evolucion_banco.png",
+    "grafico_promedios_banco.png",
+    "reporte_final_banco.html"
+  ]
+}
